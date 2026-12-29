@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324 100"><g>
+ <line x1="44.00" y1="58.00" x2="76.00" y2="28.00" stroke="#FFC814" stroke-width="17.00" stroke-linecap="round"/>
+ <line x1="44.00" y1="54.00" x2="76.00" y2="82.00" stroke="#8A2BE2" stroke-width="17.00" stroke-linecap="round"/>
+ <path d="M21.00,32.00 L43.00,32.00 L43.00,84.00 Q43.00,92.00 35.00,92.00 L29.00,92.00 Q21.00,92.00 21.00,84.00 Z" fill="#E8192C"/>
+ <path d="M21.00,33.00 L32.00,7.00 L43.00,33.00 Q40.30,29.00 37.50,33.00 Q34.80,29.00 32.00,33.00 Q29.20,29.00 26.50,33.00 Q23.70,29.00 21.00,33.00 Z" fill="#F7E1BF"/>
+ <path d="M28.20,16.00 L32.00,7.00 L35.80,16.00 Z" fill="#1E2340"/>
+ <rect x="26.30" y="40.00" width="3.60" height="44.00" rx="1.80" fill="#fff"/>
+ <rect x="34.10" y="40.00" width="3.60" height="44.00" rx="1.80" fill="#fff"/>
+</g><path transform="translate(108.00,6.00) scale(0.88)" d="M8 12V88" fill="none" stroke="#FF8A00" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(130.00,6.00) scale(0.88)" d="M8 12V88H26C50 88 60 72 60 50S50 12 26 12Z" fill="none" stroke="#1FA83A" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(197.76,6.00) scale(0.88)" d="M8 12H56L8 88H56" fill="none" stroke="#1E5BFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(262.00,6.00) scale(0.88)" d="M6 88L31 12L56 88M17 62H45" fill="none" stroke="#8A2BE2" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/></svg>
